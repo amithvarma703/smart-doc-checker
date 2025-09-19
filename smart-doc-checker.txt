@@ -1,0 +1,8 @@
+smart-doc-checker/
+ ├── smart_doc_checker_streamlit.py
+ ├── requirements_smart_doc_checker.txt
+ ├── demo_policies/
+ │     ├── security_policy.txt
+ │     ├── it_compliance_policy.txt
+ │     └── hr_handbook.txt
+ └── README.md
